@@ -53,6 +53,18 @@ const logoIconsList = [
   {
     imgPath: "/images/logos/mongodb.png",
   },
+  {
+    imgPath: "/images/logos/postgresql.png",
+  },
+  {
+    imgPath: "/images/logos/stripe.png",
+  },
+  {
+    imgPath: "/images/logos/typescript.png",
+  },
+  {
+    imgPath: "/images/logos/axios.png",
+  },
 ];
 
 const abilities = [
